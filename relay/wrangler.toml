@@ -1,5 +1,5 @@
 # Cinder City co-op relay. Deploy:
-#   export CLOUDFLARE_API_TOKEN="$(cat /home/box/.secrets/cloudflare_token)" CLOUDFLARE_ACCOUNT_ID=669ccb0555e59163dc39aaf837e995f6; npx wrangler deploy
+#   CLOUDFLARE_API_TOKEN=... CLOUDFLARE_ACCOUNT_ID=... npx wrangler deploy
 name = "cinder-city-relay"
 main = "src/index.js"
 compatibility_date = "2025-06-01"
