@@ -1,0 +1,5 @@
+.godot/
+*.import
+relay/node_modules/
+relay/.wrangler/
+relay/node_modules
